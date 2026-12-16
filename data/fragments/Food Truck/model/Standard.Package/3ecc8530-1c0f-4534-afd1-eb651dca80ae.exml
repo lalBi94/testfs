@@ -14,6 +14,10 @@
     </ATTRIBUTES>
     <DEPENDENCIES>
       <COMP relation="OwnedBehavior">
+        <COMPID name="Interaction" mc="Standard.Interaction" uid="d1aff388-f177-4820-90bd-f8eb9fdbe578"/>
+        <COMPID name="Interaction1" mc="Standard.Interaction" uid="e038ce36-ba24-407a-bd1d-dab6a72d56fa"/>
+        <COMPID name="Interaction3" mc="Standard.Interaction" uid="e649a820-06ba-428f-b1ad-cb83123c2a29"/>
+        <COMPID name="Interaction2" mc="Standard.Interaction" uid="fb660767-2fd8-48f7-84b3-bcb51ffb43a2"/>
         <COMPID name="State Machine" mc="Standard.StateMachine" uid="e46197dc-7ede-4ce5-a0df-f3d3c1bb4cc0"/>
         <COMPID name="State Machine1" mc="Standard.StateMachine" uid="c3b00dee-1be3-4596-9221-b6607bed956e"/>
         <COMPID name="State Machine2" mc="Standard.StateMachine" uid="ec8ac482-c4fc-4654-8f2a-cd9a91095b92"/>
@@ -21,6 +25,8 @@
         <COMPID name="State Machine3" mc="Standard.StateMachine" uid="7b4b5e5c-1c3c-460b-97bd-6fd587b1a7d9"/>
       </COMP>
       <COMP relation="OwnedElement">
+        <COMPID name="Systeme" mc="Standard.Class" uid="23a48088-0ba6-4fba-8bf8-2294d3cdeb78"/>
+        <COMPID name="Prestataire de paiement" mc="Standard.Class" uid="6ab1c49d-ca58-4fe4-84c5-508ce5346331"/>
         <COMPID name="Utilisateur" mc="Standard.Class" uid="614b8db8-0eb4-437b-84e2-5408e9f6798c"/>
         <OBJECT>
           <ID name="statutUtilisateur" mc="Standard.Enumeration" uid="29bafccc-dbfc-4765-80ce-99ac6c7897f5"/>
