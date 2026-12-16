@@ -1,0 +1,416 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="food truck" version="4">
+  <OBJECT>
+    <ID name="food truck" mc="Standard.Package" uid="3ecc8530-1c0f-4534-afd1-eb651dca80ae"/>
+    <PID name="Food Truck" mc="Standard.Project" uid="efb6ed28-f242-4622-9193-7695c160de41"/>
+    <ATTRIBUTES>
+      <ATT name="IsInstantiable">false</ATT>
+      <ATT name="IsAbstract">false</ATT>
+      <ATT name="IsLeaf">false</ATT>
+      <ATT name="IsRoot">false</ATT>
+      <ATT name="Visibility">Public</ATT>
+      <ATT name="Name"><![CDATA[food truck]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="OwnedBehavior">
+        <COMPID name="State Machine" mc="Standard.StateMachine" uid="e46197dc-7ede-4ce5-a0df-f3d3c1bb4cc0"/>
+        <COMPID name="State Machine1" mc="Standard.StateMachine" uid="c3b00dee-1be3-4596-9221-b6607bed956e"/>
+        <COMPID name="State Machine2" mc="Standard.StateMachine" uid="ec8ac482-c4fc-4654-8f2a-cd9a91095b92"/>
+        <COMPID name="Activity" mc="Standard.Activity" uid="6c3a6375-2fe7-4646-ae2e-6b1c3f62b1d0"/>
+        <COMPID name="State Machine3" mc="Standard.StateMachine" uid="7b4b5e5c-1c3c-460b-97bd-6fd587b1a7d9"/>
+      </COMP>
+      <COMP relation="OwnedElement">
+        <COMPID name="Utilisateur" mc="Standard.Class" uid="614b8db8-0eb4-437b-84e2-5408e9f6798c"/>
+        <OBJECT>
+          <ID name="statutUtilisateur" mc="Standard.Enumeration" uid="29bafccc-dbfc-4765-80ce-99ac6c7897f5"/>
+          <ATTRIBUTES>
+            <ATT name="IsElementary">true</ATT>
+            <ATT name="IsAbstract">false</ATT>
+            <ATT name="IsLeaf">false</ATT>
+            <ATT name="IsRoot">false</ATT>
+            <ATT name="Visibility">Public</ATT>
+            <ATT name="Name"><![CDATA[statutUtilisateur]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="Value">
+              <OBJECT>
+                <ID name="ACTIF" mc="Standard.EnumerationLiteral" uid="05480dd4-7f38-4188-85ef-da57974e21a3"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[ACTIF]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="INACTIF" mc="Standard.EnumerationLiteral" uid="81347060-f69d-4887-90bd-0a3f39968ad9"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[INACTIF]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+        <COMPID name="Propriétaire" mc="Standard.Class" uid="2a46afc7-2f85-4ed8-a09a-81158fab19c8"/>
+        <COMPID name="Cuisinier" mc="Standard.Class" uid="f9d9b9ad-fa5e-4529-936d-0241ec809da0"/>
+        <COMPID name="Client" mc="Standard.Class" uid="ae5fdb2e-cf89-4475-96b5-e68542136a37"/>
+        <COMPID name="Organisateur" mc="Standard.Class" uid="c31e0898-a50a-4f45-b7c2-a5c4a31f8034"/>
+        <COMPID name="Administrateur" mc="Standard.Class" uid="dc00da5b-db41-438b-b7b7-5df282d6c2ef"/>
+        <COMPID name="Jure" mc="Standard.Class" uid="d8fda26f-c91e-4a7e-8828-9beaf4ecefe1"/>
+        <COMPID name="Fournisseur" mc="Standard.Class" uid="ba7f1bed-126b-4e94-a089-61e6584e806d"/>
+        <COMPID name="Camion" mc="Standard.Class" uid="3cd39ebf-25cc-4b40-9d60-bab831d2fd47"/>
+        <COMPID name="Affectation" mc="Standard.Class" uid="c9a70bee-d0b5-49f3-8e35-f49eeed424da"/>
+        <COMPID name="Recette" mc="Standard.Class" uid="3e9f0d27-fd08-4fb2-b11b-4ff0c48098b0"/>
+        <OBJECT>
+          <ID name="categorie" mc="Standard.Enumeration" uid="c12dddaf-f1b8-4f00-b8c9-81ad1b07f7be"/>
+          <ATTRIBUTES>
+            <ATT name="IsElementary">true</ATT>
+            <ATT name="IsAbstract">false</ATT>
+            <ATT name="IsLeaf">false</ATT>
+            <ATT name="IsRoot">false</ATT>
+            <ATT name="Visibility">Public</ATT>
+            <ATT name="Name"><![CDATA[categorie]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="Value">
+              <OBJECT>
+                <ID name="ENTREE" mc="Standard.EnumerationLiteral" uid="d3963e8b-7c5d-4eda-a250-8624a2867caa"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[ENTREE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="PLAT" mc="Standard.EnumerationLiteral" uid="84c123f5-4419-435c-a89f-fa388d51e980"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[PLAT]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="DESSERT" mc="Standard.EnumerationLiteral" uid="bc33efb0-2877-4ef7-916b-b762c0bcbbd2"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[DESSERT]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+        <COMPID name="Ingredient" mc="Standard.Class" uid="f0d888e5-ba04-429d-98e2-5953f9eff5f0"/>
+        <COMPID name="Allergene" mc="Standard.Class" uid="db0efabf-05e2-43c6-bb42-9e7b9e0162c5"/>
+        <COMPID name="Portion" mc="Standard.Class" uid="d0049574-15de-4900-a74e-9d9745da9b5a"/>
+        <COMPID name="Lot" mc="Standard.Class" uid="cf61ef56-360a-4ab2-8be2-dfec742affe4"/>
+        <COMPID name="Stock" mc="Standard.Class" uid="88e6479a-7f76-4742-b9d6-ce2f893d76be"/>
+        <COMPID name="Commande" mc="Standard.Class" uid="aab9cc9b-8623-4da9-9b43-203b391a65d8"/>
+        <COMPID name="LigneCommande" mc="Standard.Class" uid="bc048533-48a3-47a0-a94c-240ae19a4f42"/>
+        <COMPID name="Paiement " mc="Standard.Class" uid="3d8c953c-7c24-401e-87c1-64017774351a"/>
+        <COMPID name="Festival" mc="Standard.Class" uid="02b6f976-309e-44d0-8db0-cb203911e750"/>
+        <COMPID name="Epreuve" mc="Standard.Class" uid="1d441d45-7d5d-4bb8-b599-62e587cf055d"/>
+        <COMPID name="BattleBurger" mc="Standard.Class" uid="327fb4d6-f055-4706-9d44-78d3d9969720"/>
+        <COMPID name="MysteryBox" mc="Standard.Class" uid="6c02cefa-af9d-4f33-938d-e4e76adf75a0"/>
+        <COMPID name="SpeedCooking" mc="Standard.Class" uid="cc745087-dff2-4317-b96e-6f8704153afc"/>
+        <COMPID name="ZeroWaste" mc="Standard.Class" uid="fbed1395-29f6-4370-8790-8ce43991f65e"/>
+        <COMPID name="Final" mc="Standard.Class" uid="967d3321-8580-4b92-9f66-52ae1bffdf95"/>
+        <COMPID name="Inscription" mc="Standard.Class" uid="14932e5c-2e7e-45ba-9290-994b1a44702b"/>
+        <COMPID name="Realisation" mc="Standard.Class" uid="08531204-550c-4e9a-9b2e-bc2ace4b08a9"/>
+        <COMPID name="Critere" mc="Standard.Class" uid="5f058bc8-038c-4dc8-852a-3c3502905091"/>
+        <COMPID name="Evaluation" mc="Standard.Class" uid="252c382c-519e-4da2-a0b9-3ed4994b1131"/>
+        <COMPID name="NoteCritere" mc="Standard.Class" uid="8c14642e-eecc-4886-b6eb-09d2eeb5478c"/>
+        <COMPID name="Classement" mc="Standard.Class" uid="f3e5c8ed-ddd9-49ed-9ee6-e02eac1e0704"/>
+        <OBJECT>
+          <ID name="statutEvaluation" mc="Standard.Enumeration" uid="2567799b-8b62-4f9b-a1e4-9b33057ebee2"/>
+          <ATTRIBUTES>
+            <ATT name="IsElementary">true</ATT>
+            <ATT name="IsAbstract">false</ATT>
+            <ATT name="IsLeaf">false</ATT>
+            <ATT name="IsRoot">false</ATT>
+            <ATT name="Visibility">Public</ATT>
+            <ATT name="Name"><![CDATA[statutEvaluation]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="Value">
+              <OBJECT>
+                <ID name="EN_SAISIE" mc="Standard.EnumerationLiteral" uid="0eb359e9-686b-40e9-bbe5-abd6886ee658"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[EN_SAISIE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="VALIDEE" mc="Standard.EnumerationLiteral" uid="e0e89998-0583-4134-b76d-cc90517bb50b"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[VALIDEE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="REOUVERTE" mc="Standard.EnumerationLiteral" uid="8a285790-68d7-46f6-a1ad-b117f0e3db51"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[REOUVERTE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="etatEpreuve" mc="Standard.Enumeration" uid="ad57d65a-c883-4b74-a011-d4ea0c2f1d03"/>
+          <ATTRIBUTES>
+            <ATT name="IsElementary">true</ATT>
+            <ATT name="IsAbstract">false</ATT>
+            <ATT name="IsLeaf">false</ATT>
+            <ATT name="IsRoot">false</ATT>
+            <ATT name="Visibility">Public</ATT>
+            <ATT name="Name"><![CDATA[etatEpreuve]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="Value">
+              <OBJECT>
+                <ID name="PLANIFIEE" mc="Standard.EnumerationLiteral" uid="57067688-cfc3-4293-b77a-91021f88f0bb"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[PLANIFIEE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="OUVERTE" mc="Standard.EnumerationLiteral" uid="5f8c30b7-0a34-4336-aafa-e6304b9c862c"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[OUVERTE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="EN_COURS" mc="Standard.EnumerationLiteral" uid="0b17d64e-2b8d-438b-ae5e-5996da9ecceb"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[EN_COURS]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="TERMINEE" mc="Standard.EnumerationLiteral" uid="ad86f477-21a6-41a8-a91f-12a45df86525"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[TERMINEE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="ANNULEE" mc="Standard.EnumerationLiteral" uid="0cbab419-deb6-46fd-8219-0eb635781585"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[ANNULEE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="statutInscription" mc="Standard.Enumeration" uid="8bfaf476-128b-4d3c-a81f-d3df57b7ba16"/>
+          <ATTRIBUTES>
+            <ATT name="IsElementary">true</ATT>
+            <ATT name="IsAbstract">false</ATT>
+            <ATT name="IsLeaf">false</ATT>
+            <ATT name="IsRoot">false</ATT>
+            <ATT name="Visibility">Public</ATT>
+            <ATT name="Name"><![CDATA[statutInscription]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="Value">
+              <OBJECT>
+                <ID name="EN_ATTENTE" mc="Standard.EnumerationLiteral" uid="f125d742-6f4b-489f-abe1-7df77b454a6e"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[EN_ATTENTE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="ACCEPTEE" mc="Standard.EnumerationLiteral" uid="ba11e5d3-21ce-4739-8025-d65d5649659a"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[ACCEPTEE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="REFUSEE" mc="Standard.EnumerationLiteral" uid="9624dd79-3ef6-4aac-a92f-ee4daee9103a"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[REFUSEE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+        <COMPID name="Role" mc="Standard.Class" uid="39c345a6-c5f0-481b-ab56-e4e5b13e1c91"/>
+        <OBJECT>
+          <ID name="etatCommande" mc="Standard.Enumeration" uid="0a689bda-1af9-459e-b78c-7a32713d0e81"/>
+          <ATTRIBUTES>
+            <ATT name="IsElementary">true</ATT>
+            <ATT name="IsAbstract">false</ATT>
+            <ATT name="IsLeaf">false</ATT>
+            <ATT name="IsRoot">false</ATT>
+            <ATT name="Visibility">Public</ATT>
+            <ATT name="Name"><![CDATA[etatCommande]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="Value">
+              <OBJECT>
+                <ID name="VALIDATION" mc="Standard.EnumerationLiteral" uid="19a6524e-99fc-4ae1-b629-4f23f109b1b3"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[VALIDATION]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="PAIEMENT" mc="Standard.EnumerationLiteral" uid="23f4ff06-2b5a-4dc5-9a6b-5589b08c9c5f"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[PAIEMENT]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="PREPARATION" mc="Standard.EnumerationLiteral" uid="109d9e2e-556d-4bee-91d6-f9492c3bf577"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[PREPARATION]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="PRETE" mc="Standard.EnumerationLiteral" uid="2ebbc4c9-1c3d-41a2-a406-e7c86c03ce70"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[PRETE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="ANNULEE" mc="Standard.EnumerationLiteral" uid="71d81e8f-d423-415d-ada7-36c5d848b470"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[ANNULEE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="REMBOURSEE" mc="Standard.EnumerationLiteral" uid="6b87d012-2aae-4046-8d09-446edda760e6"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[REMBOURSEE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="LIVREE" mc="Standard.EnumerationLiteral" uid="83d10400-3114-4817-a2e4-a9ffe2343d89"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[LIVREE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="REMBOURSEMENT" mc="Standard.EnumerationLiteral" uid="d6e9586f-e3ce-41f7-90e1-d9a11b30fcd1"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[REMBOURSEMENT]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="ENATTENTE" mc="Standard.EnumerationLiteral" uid="6314df93-5b8b-4246-892c-fd2f80b3c7dc"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[ENATTENTE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="INVALIDE" mc="Standard.EnumerationLiteral" uid="cc8a69a0-7795-4a81-801e-2dd773379650"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[INVALIDE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+        <OBJECT>
+          <ID name="etatPaiement" mc="Standard.Enumeration" uid="ff0d023b-e8cf-43e7-9de1-b9b2b7c27b32"/>
+          <ATTRIBUTES>
+            <ATT name="IsElementary">true</ATT>
+            <ATT name="IsAbstract">false</ATT>
+            <ATT name="IsLeaf">false</ATT>
+            <ATT name="IsRoot">false</ATT>
+            <ATT name="Visibility">Public</ATT>
+            <ATT name="Name"><![CDATA[etatPaiement]]></ATT>
+            <ATT name="status">1970354901745664</ATT>
+          </ATTRIBUTES>
+          <DEPENDENCIES>
+            <COMP relation="Value">
+              <OBJECT>
+                <ID name="PAYE" mc="Standard.EnumerationLiteral" uid="e184b7cb-6438-4fc3-93da-679f40d771f0"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[PAYE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="NON-PAYE" mc="Standard.EnumerationLiteral" uid="7c798df3-2cdc-4e79-be27-78f4765665a6"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[NON-PAYE]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="ENCOURS" mc="Standard.EnumerationLiteral" uid="feff79b0-2855-4141-b246-dbb161f595ba"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[ENCOURS]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+              <OBJECT>
+                <ID name="ECHEC" mc="Standard.EnumerationLiteral" uid="b85b7381-dd70-42cb-bd55-aa0dc646ef19"/>
+                <ATTRIBUTES>
+                  <ATT name="Name"><![CDATA[ECHEC]]></ATT>
+                  <ATT name="status">1970354901745664</ATT>
+                </ATTRIBUTES>
+                <DEPENDENCIES></DEPENDENCIES>
+              </OBJECT>
+            </COMP>
+          </DEPENDENCIES>
+        </OBJECT>
+      </COMP>
+      <COMP relation="Product">
+        <COMPID name="Diagramme de classe food truck" mc="Standard.ClassDiagram" uid="0b4250a2-d35f-44c5-a592-246db8b8bb57"/>
+        <COMPID name="Diagramme de classe Competition" mc="Standard.ClassDiagram" uid="ab9f2979-e4ae-416a-869e-2606e8799e07"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>

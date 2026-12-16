@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="Food Truck" version="4">
+  <OBJECT>
+    <ID name="Food Truck" mc="Infrastructure.DiagramSet" uid="e442425a-da16-4174-b925-86a82113fea4"/>
+    <PID name="Food Truck" mc="Standard.Project" uid="efb6ed28-f242-4622-9193-7695c160de41"/>
+    <ATTRIBUTES>
+      <ATT name="Name"><![CDATA[Food Truck]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES></DEPENDENCIES>
+  </OBJECT>
+</EXT>

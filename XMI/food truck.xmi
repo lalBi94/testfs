@@ -1,0 +1,1022 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="2.1" xmlns:xmi="http://schema.omg.org/spec/XMI/2.1" xmlns:uml="http://www.eclipse.org/uml2/3.0.0/UML" xmi:id="_6gN9IPGeEfGfB6FEq0PeUQ" name="food truck">
+  <eAnnotations xmi:id="_6gN9IfGeEfGfB6FEq0PeUQ" source="Objing">
+    <contents xmi:type="uml:Property" xmi:id="_6gN9IvGeEfGfB6FEq0PeUQ" name="exporterVersion">
+      <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9I_GeEfGfB6FEq0PeUQ" value="3.0.0"/>
+    </contents>
+    <contents xmi:type="uml:Property" xmi:id="_6gN9JPGeEfGfB6FEq0PeUQ" name="isRoundTrip"/>
+  </eAnnotations>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN9JfGeEfGfB6FEq0PeUQ" name="Utilisateur">
+    <ownedAttribute xmi:id="_6gN9JvGeEfGfB6FEq0PeUQ" name="identifiant" visibility="protected" isUnique="false">
+      <eAnnotations xmi:id="_6gN9J_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9KPGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9KfGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9KvGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9K_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9LPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9LfGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN9LvGeEfGfB6FEq0PeUQ" name="nom" visibility="protected" isUnique="false">
+      <eAnnotations xmi:id="_6gN9L_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9MPGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9MfGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9MvGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9M_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9NPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9NfGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN9NvGeEfGfB6FEq0PeUQ" name="prenom" visibility="protected" isUnique="false">
+      <eAnnotations xmi:id="_6gN9N_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9OPGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9OfGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9OvGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9O_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9PPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9PfGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN9PvGeEfGfB6FEq0PeUQ" name="courriel" visibility="protected" isUnique="false">
+      <eAnnotations xmi:id="_6gN9P_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9QPGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9QfGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9QvGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9Q_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9RPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9RfGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN9RvGeEfGfB6FEq0PeUQ" name="statut" visibility="protected" type="_6gN9a_GeEfGfB6FEq0PeUQ" isUnique="false">
+      <eAnnotations xmi:id="_6gN9R_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9SPGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9SfGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9SvGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9S_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9TPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9TfGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_6gN9TvGeEfGfB6FEq0PeUQ" name="getId" visibility="public">
+      <ownedParameter xmi:id="_6gN9T_GeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9UPGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9UfGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9UvGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN9U_GeEfGfB6FEq0PeUQ" name="getNom" visibility="public">
+      <ownedComment xmi:id="_6gN9VPGeEfGfB6FEq0PeUQ">
+        <eAnnotations xmi:id="_6gN9VfGeEfGfB6FEq0PeUQ" source="Objing">
+          <contents xmi:type="uml:Property" xmi:id="_6gN9VvGeEfGfB6FEq0PeUQ" name="NoteType_Name">
+            <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9V_GeEfGfB6FEq0PeUQ" value="description"/>
+          </contents>
+        </eAnnotations>
+        <body>&lt;Saisir le texte de la note ici></body>
+      </ownedComment>
+      <ownedParameter xmi:id="_6gN9WPGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9WfGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9WvGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9W_GeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN9XPGeEfGfB6FEq0PeUQ" name="getPrenom" visibility="public">
+      <ownedParameter xmi:id="_6gN9XfGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9XvGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9X_GeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9YPGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN9YfGeEfGfB6FEq0PeUQ" name="getCouriel" visibility="public">
+      <ownedParameter xmi:id="_6gN9YvGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9Y_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9ZPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9ZfGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN9ZvGeEfGfB6FEq0PeUQ" name="getStatut" visibility="public">
+      <ownedParameter xmi:id="_6gN9Z_GeEfGfB6FEq0PeUQ" type="_6gN9a_GeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9aPGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9afGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9avGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_6gN9a_GeEfGfB6FEq0PeUQ" name="statutUtilisateur">
+    <ownedLiteral xmi:id="_6gN9bPGeEfGfB6FEq0PeUQ" name="PROPRIETAIRE"/>
+    <ownedLiteral xmi:id="_6gN9bfGeEfGfB6FEq0PeUQ" name="CUISINIER"/>
+    <ownedLiteral xmi:id="_6gN9bvGeEfGfB6FEq0PeUQ" name="CLIENT"/>
+    <ownedLiteral xmi:id="_6gN9b_GeEfGfB6FEq0PeUQ" name="ORGANISATEUR"/>
+    <ownedLiteral xmi:id="_6gN9cPGeEfGfB6FEq0PeUQ" name="ADMINISTRATEUR"/>
+    <ownedLiteral xmi:id="_6gN9cfGeEfGfB6FEq0PeUQ" name="JURE"/>
+    <ownedLiteral xmi:id="_6gN9cvGeEfGfB6FEq0PeUQ" name="FOURNISSEUR"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN9c_GeEfGfB6FEq0PeUQ" name="Propriétaire">
+    <generalization xmi:id="_6gN9dPGeEfGfB6FEq0PeUQ" general="_6gN9JfGeEfGfB6FEq0PeUQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN9dfGeEfGfB6FEq0PeUQ" name="Cuisinier">
+    <generalization xmi:id="_6gN9dvGeEfGfB6FEq0PeUQ" general="_6gN9JfGeEfGfB6FEq0PeUQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN9d_GeEfGfB6FEq0PeUQ" name="Client">
+    <generalization xmi:id="_6gN9ePGeEfGfB6FEq0PeUQ" general="_6gN9JfGeEfGfB6FEq0PeUQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN9efGeEfGfB6FEq0PeUQ" name="Organisateur">
+    <generalization xmi:id="_6gN9evGeEfGfB6FEq0PeUQ" general="_6gN9JfGeEfGfB6FEq0PeUQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN9e_GeEfGfB6FEq0PeUQ" name="Administrateur">
+    <generalization xmi:id="_6gN9fPGeEfGfB6FEq0PeUQ" general="_6gN9JfGeEfGfB6FEq0PeUQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN9ffGeEfGfB6FEq0PeUQ" name="Jure">
+    <generalization xmi:id="_6gN9fvGeEfGfB6FEq0PeUQ" general="_6gN9JfGeEfGfB6FEq0PeUQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN9f_GeEfGfB6FEq0PeUQ" name="Fournisseur">
+    <generalization xmi:id="_6gN9gPGeEfGfB6FEq0PeUQ" general="_6gN9JfGeEfGfB6FEq0PeUQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN9gfGeEfGfB6FEq0PeUQ" name="Camion">
+    <ownedAttribute xmi:id="_6gN9gvGeEfGfB6FEq0PeUQ" visibility="public" type="_6gN9_PGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN91PGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN9g_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9hPGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9hfGeEfGfB6FEq0PeUQ" value="0"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9hvGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9h_GeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9iPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9ifGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <ownedComment xmi:id="_6gN9ivGeEfGfB6FEq0PeUQ">
+        <eAnnotations xmi:id="_6gN9i_GeEfGfB6FEq0PeUQ" source="Objing">
+          <contents xmi:type="uml:Property" xmi:id="_6gN9jPGeEfGfB6FEq0PeUQ" name="NoteType_Name">
+            <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9jfGeEfGfB6FEq0PeUQ" value="description"/>
+          </contents>
+        </eAnnotations>
+        <body>&lt;Saisir le texte de la note ici></body>
+      </ownedComment>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9jvGeEfGfB6FEq0PeUQ" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9j_GeEfGfB6FEq0PeUQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN9kPGeEfGfB6FEq0PeUQ" name="element" visibility="public" type="_6gN-N_GeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN93fGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN9kfGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9kvGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9k_GeEfGfB6FEq0PeUQ" value="0"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9lPGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9lfGeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9lvGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9l_GeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9mPGeEfGfB6FEq0PeUQ" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9mfGeEfGfB6FEq0PeUQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN9mvGeEfGfB6FEq0PeUQ" name="stock" visibility="public" type="_6gN_dfGeEfGfB6FEq0PeUQ" isUnique="false" aggregation="composite" association="_6gN96PGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN9m_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9nPGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9nfGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9nvGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9n_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9oPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9ofGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN9ovGeEfGfB6FEq0PeUQ" name="propriétaire" visibility="public" type="_6gN9c_GeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN98fGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN9o_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9pPGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9pfGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9pvGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9p_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9qPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9qfGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN9qvGeEfGfB6FEq0PeUQ" name="identifiant" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN9q_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9rPGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9rfGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9rvGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9r_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9sPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9sfGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_6gN9svGeEfGfB6FEq0PeUQ" name="getId" visibility="public">
+      <ownedParameter xmi:id="_6gN9s_GeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9tPGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9tfGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9tvGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN9t_GeEfGfB6FEq0PeUQ" name="ajouterRecette" visibility="public">
+      <ownedParameter xmi:id="_6gN9uPGeEfGfB6FEq0PeUQ" name="recette" type="_6gN-N_GeEfGfB6FEq0PeUQ" isUnique="false">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9ufGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9uvGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9u_GeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN9vPGeEfGfB6FEq0PeUQ" name="ajouterAffectation" visibility="public">
+      <ownedParameter xmi:id="_6gN9vfGeEfGfB6FEq0PeUQ" name="affectation" type="_6gN9_PGeEfGfB6FEq0PeUQ" isUnique="false">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9vvGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9v_GeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9wPGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN9wfGeEfGfB6FEq0PeUQ" name="supprimerAffectation" visibility="public">
+      <ownedParameter xmi:id="_6gN9wvGeEfGfB6FEq0PeUQ" name="affectation" type="_6gN9_PGeEfGfB6FEq0PeUQ" isUnique="false">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9w_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9xPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9xfGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+      <ownedParameter xmi:id="_6gN9xvGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9x_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9yPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9yfGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN9yvGeEfGfB6FEq0PeUQ" name="archiverRecette" visibility="public">
+      <ownedParameter xmi:id="_6gN9y_GeEfGfB6FEq0PeUQ" name="recette" type="_6gN-N_GeEfGfB6FEq0PeUQ" isUnique="false">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9zPGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9zfGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9zvGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN9z_GeEfGfB6FEq0PeUQ" name="getStock" visibility="public">
+      <ownedParameter xmi:id="_6gN90PGeEfGfB6FEq0PeUQ" type="_6gN_dfGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN90fGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN90vGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN90_GeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6gN91PGeEfGfB6FEq0PeUQ" memberEnd="_6gN9gvGeEfGfB6FEq0PeUQ _6gN91fGeEfGfB6FEq0PeUQ">
+    <ownedEnd xmi:id="_6gN91fGeEfGfB6FEq0PeUQ" visibility="public" type="_6gN9gfGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN91PGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN91vGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN91_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN92PGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN92fGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN92vGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN92_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN93PGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6gN93fGeEfGfB6FEq0PeUQ" memberEnd="_6gN9kPGeEfGfB6FEq0PeUQ _6gN93vGeEfGfB6FEq0PeUQ">
+    <ownedEnd xmi:id="_6gN93vGeEfGfB6FEq0PeUQ" name="menu" visibility="public" type="_6gN9gfGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN93fGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN93_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN94PGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN94fGeEfGfB6FEq0PeUQ" value="0"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN94vGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN94_GeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN95PGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN95fGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN95vGeEfGfB6FEq0PeUQ" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN95_GeEfGfB6FEq0PeUQ"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6gN96PGeEfGfB6FEq0PeUQ" memberEnd="_6gN9mvGeEfGfB6FEq0PeUQ _6gN96fGeEfGfB6FEq0PeUQ">
+    <ownedEnd xmi:id="_6gN96fGeEfGfB6FEq0PeUQ" visibility="public" type="_6gN9gfGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN96PGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN96vGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN96_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN97PGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN97fGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN97vGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN97_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN98PGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6gN98fGeEfGfB6FEq0PeUQ" memberEnd="_6gN9ovGeEfGfB6FEq0PeUQ _6gN98vGeEfGfB6FEq0PeUQ">
+    <ownedEnd xmi:id="_6gN98vGeEfGfB6FEq0PeUQ" visibility="public" type="_6gN9gfGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN98fGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN98_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN99PGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN99fGeEfGfB6FEq0PeUQ" value="0"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN99vGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN99_GeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN9-PGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN9-fGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN9-vGeEfGfB6FEq0PeUQ" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN9-_GeEfGfB6FEq0PeUQ"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN9_PGeEfGfB6FEq0PeUQ" name="Affectation">
+    <ownedAttribute xmi:id="_6gN9_fGeEfGfB6FEq0PeUQ" visibility="public" type="_6gN9dfGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN-LPGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN9_vGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN9__GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-APGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-AfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-AvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-A_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-BPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-BfGeEfGfB6FEq0PeUQ" name="fonction" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-BvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-B_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-CPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-CfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-CvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-C_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-DPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-DfGeEfGfB6FEq0PeUQ" name="debut" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-DvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-D_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-EPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-EfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-EvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-E_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-FPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-FfGeEfGfB6FEq0PeUQ" name="fin" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-FvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-F_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-GPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-GfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-GvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-G_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-HPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_6gN-HfGeEfGfB6FEq0PeUQ" name="getFonction" visibility="public">
+      <ownedParameter xmi:id="_6gN-HvGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-H_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-IPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-IfGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-IvGeEfGfB6FEq0PeUQ" name="getDebut" visibility="public">
+      <ownedParameter xmi:id="_6gN-I_GeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-JPGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-JfGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-JvGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-J_GeEfGfB6FEq0PeUQ" name="getFin" visibility="public">
+      <ownedParameter xmi:id="_6gN-KPGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-KfGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-KvGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-K_GeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6gN-LPGeEfGfB6FEq0PeUQ" memberEnd="_6gN9_fGeEfGfB6FEq0PeUQ _6gN-LfGeEfGfB6FEq0PeUQ">
+    <ownedEnd xmi:id="_6gN-LfGeEfGfB6FEq0PeUQ" visibility="public" type="_6gN9_PGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN-LPGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN-LvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-L_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-MPGeEfGfB6FEq0PeUQ" value="0"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-MfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-MvGeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-M_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-NPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-NfGeEfGfB6FEq0PeUQ" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-NvGeEfGfB6FEq0PeUQ"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN-N_GeEfGfB6FEq0PeUQ" name="Recette">
+    <ownedAttribute xmi:id="_6gN-OPGeEfGfB6FEq0PeUQ" name="element" visibility="public" type="_6gN-9fGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN-nfGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN-OfGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-OvGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-O_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-PPGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-PfGeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-PvGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-P_GeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-QPGeEfGfB6FEq0PeUQ" value="*"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-QfGeEfGfB6FEq0PeUQ" name="nom" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-QvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-Q_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-RPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-RfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-RvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-R_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-SPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-SfGeEfGfB6FEq0PeUQ" name="description" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-SvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-S_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-TPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-TfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-TvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-T_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-UPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-UfGeEfGfB6FEq0PeUQ" name="categorie" visibility="private" type="_6gN-pvGeEfGfB6FEq0PeUQ" isUnique="false">
+      <eAnnotations xmi:id="_6gN-UvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-U_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-VPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-VfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-VvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-V_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-WPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-WfGeEfGfB6FEq0PeUQ" name="prix" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-WvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-W_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-XPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-XfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-XvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-X_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-YPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-YfGeEfGfB6FEq0PeUQ" name="difficulté" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-YvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-Y_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-ZPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-ZfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-ZvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-Z_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-aPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-afGeEfGfB6FEq0PeUQ" name="dureePreparation" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-avGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-a_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-bPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-bfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-bvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-b_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-cPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_6gN-cfGeEfGfB6FEq0PeUQ" name="getNom" visibility="public">
+      <ownedParameter xmi:id="_6gN-cvGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-c_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-dPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-dfGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-dvGeEfGfB6FEq0PeUQ" name="getDescription" visibility="public">
+      <ownedParameter xmi:id="_6gN-d_GeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-ePGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-efGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-evGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-e_GeEfGfB6FEq0PeUQ" name="getCategorie" visibility="public">
+      <ownedParameter xmi:id="_6gN-fPGeEfGfB6FEq0PeUQ" type="_6gN-pvGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-ffGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-fvGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-f_GeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-gPGeEfGfB6FEq0PeUQ" name="getPrix" visibility="public">
+      <ownedParameter xmi:id="_6gN-gfGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-gvGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-g_GeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-hPGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-hfGeEfGfB6FEq0PeUQ" name="getDifficulte" visibility="public">
+      <ownedParameter xmi:id="_6gN-hvGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-h_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-iPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-ifGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-ivGeEfGfB6FEq0PeUQ" name="getDureePreparation" visibility="public">
+      <ownedParameter xmi:id="_6gN-i_GeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-jPGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-jfGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-jvGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-j_GeEfGfB6FEq0PeUQ" name="ajouterPortion" visibility="public">
+      <ownedParameter xmi:id="_6gN-kPGeEfGfB6FEq0PeUQ" name="portion" type="_6gN-9fGeEfGfB6FEq0PeUQ" isUnique="false">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-kfGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-kvGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-k_GeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-lPGeEfGfB6FEq0PeUQ" name="supprimerPortion" visibility="public">
+      <ownedParameter xmi:id="_6gN-lfGeEfGfB6FEq0PeUQ" name="portion" type="_6gN-9fGeEfGfB6FEq0PeUQ" isUnique="false">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-lvGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-l_GeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-mPGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+      <ownedParameter xmi:id="_6gN-mfGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-mvGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-m_GeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-nPGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6gN-nfGeEfGfB6FEq0PeUQ" memberEnd="_6gN-OPGeEfGfB6FEq0PeUQ _6gN-nvGeEfGfB6FEq0PeUQ">
+    <ownedEnd xmi:id="_6gN-nvGeEfGfB6FEq0PeUQ" name="liste" visibility="public" type="_6gN-N_GeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN-nfGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN-n_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-oPGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-ofGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-ovGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-o_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-pPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-pfGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Enumeration" xmi:id="_6gN-pvGeEfGfB6FEq0PeUQ" name="categorie">
+    <ownedLiteral xmi:id="_6gN-p_GeEfGfB6FEq0PeUQ" name="ENTREE"/>
+    <ownedLiteral xmi:id="_6gN-qPGeEfGfB6FEq0PeUQ" name="PLAT"/>
+    <ownedLiteral xmi:id="_6gN-qfGeEfGfB6FEq0PeUQ" name="DESSERT"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN-qvGeEfGfB6FEq0PeUQ" name="Ingredient">
+    <ownedAttribute xmi:id="_6gN-q_GeEfGfB6FEq0PeUQ" visibility="public" type="_6gN-2vGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN-z_GeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN-rPGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-rfGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-rvGeEfGfB6FEq0PeUQ" value="0"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-r_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-sPGeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-sfGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-svGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-s_GeEfGfB6FEq0PeUQ" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-tPGeEfGfB6FEq0PeUQ"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-tfGeEfGfB6FEq0PeUQ" name="nom" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-tvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-t_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-uPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-ufGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-uvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-u_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-vPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-vfGeEfGfB6FEq0PeUQ" name="reference" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-vvGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-v_GeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-wPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-wfGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-wvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-w_GeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-xPGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_6gN-xfGeEfGfB6FEq0PeUQ" name="getNom" visibility="public">
+      <ownedParameter xmi:id="_6gN-xvGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-x_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-yPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-yfGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-yvGeEfGfB6FEq0PeUQ" name="getReference" visibility="public">
+      <ownedParameter xmi:id="_6gN-y_GeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-zPGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-zfGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-zvGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6gN-z_GeEfGfB6FEq0PeUQ" memberEnd="_6gN-q_GeEfGfB6FEq0PeUQ _6gN-0PGeEfGfB6FEq0PeUQ">
+    <ownedEnd xmi:id="_6gN-0PGeEfGfB6FEq0PeUQ" visibility="public" type="_6gN-qvGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN-z_GeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN-0fGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-0vGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-0_GeEfGfB6FEq0PeUQ" value="0"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-1PGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-1fGeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-1vGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-1_GeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-2PGeEfGfB6FEq0PeUQ" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-2fGeEfGfB6FEq0PeUQ"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN-2vGeEfGfB6FEq0PeUQ" name="Allergene">
+    <ownedAttribute xmi:id="_6gN-2_GeEfGfB6FEq0PeUQ" name="nom" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-3PGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-3fGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-3vGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-3_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-4PGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-4fGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-4vGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-4_GeEfGfB6FEq0PeUQ" name="symptomes" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-5PGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN-5fGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-5vGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-5_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-6PGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-6fGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-6vGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_6gN-6_GeEfGfB6FEq0PeUQ" name="getNom" visibility="public">
+      <ownedParameter xmi:id="_6gN-7PGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-7fGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-7vGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-7_GeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN-8PGeEfGfB6FEq0PeUQ" name="getSymptomes" visibility="public">
+      <ownedParameter xmi:id="_6gN-8fGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN-8vGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN-8_GeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-9PGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN-9fGeEfGfB6FEq0PeUQ" name="Portion">
+    <ownedAttribute xmi:id="_6gN-9vGeEfGfB6FEq0PeUQ" visibility="public" type="_6gN-qvGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN_C_GeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN-9_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN--PGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN--fGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN--vGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN--_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN-_PGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN-_fGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN-_vGeEfGfB6FEq0PeUQ" name="quantite" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN-__GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_APGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_AfGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_AvGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_A_GeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_BPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_BfGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_6gN_BvGeEfGfB6FEq0PeUQ" name="getQuantite" visibility="public">
+      <ownedParameter xmi:id="_6gN_B_GeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_CPGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_CfGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_CvGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6gN_C_GeEfGfB6FEq0PeUQ" memberEnd="_6gN-9vGeEfGfB6FEq0PeUQ _6gN_DPGeEfGfB6FEq0PeUQ">
+    <ownedEnd xmi:id="_6gN_DPGeEfGfB6FEq0PeUQ" visibility="public" type="_6gN-9fGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN_C_GeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN_DfGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_DvGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_D_GeEfGfB6FEq0PeUQ" value="0"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_EPGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_EfGeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_EvGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_E_GeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_FPGeEfGfB6FEq0PeUQ" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_FfGeEfGfB6FEq0PeUQ"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN_FvGeEfGfB6FEq0PeUQ" name="Lot">
+    <ownedAttribute xmi:id="_6gN_F_GeEfGfB6FEq0PeUQ" visibility="public" type="_6gN-qvGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN_avGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN_GPGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_GfGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_GvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_G_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_HPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_HfGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_HvGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN_H_GeEfGfB6FEq0PeUQ" name="numero" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN_IPGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_IfGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_IvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_I_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_JPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_JfGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_JvGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN_J_GeEfGfB6FEq0PeUQ" name="quantite" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN_KPGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_KfGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_KvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_K_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_LPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_LfGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_LvGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN_L_GeEfGfB6FEq0PeUQ" name="reception" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN_MPGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_MfGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_MvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_M_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_NPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_NfGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_NvGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN_N_GeEfGfB6FEq0PeUQ" name="peremption" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN_OPGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_OfGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_OvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_O_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_PPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_PfGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_PvGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:id="_6gN_P_GeEfGfB6FEq0PeUQ" name="origine" visibility="private" isUnique="false">
+      <eAnnotations xmi:id="_6gN_QPGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_QfGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_QvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_Q_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_RPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_RfGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_RvGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_6gN_R_GeEfGfB6FEq0PeUQ" name="getNumero" visibility="public">
+      <ownedParameter xmi:id="_6gN_SPGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_SfGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_SvGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_S_GeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN_TPGeEfGfB6FEq0PeUQ" name="getQuantite" visibility="public">
+      <ownedParameter xmi:id="_6gN_TfGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_TvGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_T_GeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_UPGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN_UfGeEfGfB6FEq0PeUQ" name="getReception" visibility="public">
+      <ownedParameter xmi:id="_6gN_UvGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_U_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_VPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_VfGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN_VvGeEfGfB6FEq0PeUQ" name="getPeremption" visibility="public">
+      <ownedParameter xmi:id="_6gN_V_GeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_WPGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_WfGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_WvGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN_W_GeEfGfB6FEq0PeUQ" name="getOrigine" visibility="public">
+      <ownedParameter xmi:id="_6gN_XPGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_XfGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_XvGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_X_GeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN_YPGeEfGfB6FEq0PeUQ" name="preleverQuantite" visibility="public">
+      <ownedParameter xmi:id="_6gN_YfGeEfGfB6FEq0PeUQ" name="quantite" isUnique="false">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_YvGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_Y_GeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_ZPGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN_ZfGeEfGfB6FEq0PeUQ" name="estVide" visibility="public">
+      <ownedParameter xmi:id="_6gN_ZvGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_Z_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_aPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_afGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6gN_avGeEfGfB6FEq0PeUQ" memberEnd="_6gN_F_GeEfGfB6FEq0PeUQ _6gN_a_GeEfGfB6FEq0PeUQ">
+    <ownedEnd xmi:id="_6gN_a_GeEfGfB6FEq0PeUQ" visibility="public" type="_6gN_FvGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN_avGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN_bPGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_bfGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_bvGeEfGfB6FEq0PeUQ" value="0"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_b_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_cPGeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_cfGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_cvGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_c_GeEfGfB6FEq0PeUQ" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_dPGeEfGfB6FEq0PeUQ"/>
+    </ownedEnd>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_6gN_dfGeEfGfB6FEq0PeUQ" name="Stock">
+    <ownedAttribute xmi:id="_6gN_dvGeEfGfB6FEq0PeUQ" name="lot" visibility="public" type="_6gN_FvGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN_jvGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN_d_GeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_ePGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_efGeEfGfB6FEq0PeUQ" value="0"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_evGeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_e_GeEfGfB6FEq0PeUQ" value="*"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_fPGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_ffGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+      <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_fvGeEfGfB6FEq0PeUQ" value="*"/>
+      <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_f_GeEfGfB6FEq0PeUQ"/>
+    </ownedAttribute>
+    <ownedOperation xmi:id="_6gN_gPGeEfGfB6FEq0PeUQ" name="ajouterLot" visibility="public">
+      <ownedParameter xmi:id="_6gN_gfGeEfGfB6FEq0PeUQ" name="lot" type="_6gN_FvGeEfGfB6FEq0PeUQ" isUnique="false">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_gvGeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_g_GeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_hPGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:id="_6gN_hfGeEfGfB6FEq0PeUQ" name="supprimerLot" visibility="public">
+      <ownedParameter xmi:id="_6gN_hvGeEfGfB6FEq0PeUQ" name="lot" type="_6gN_FvGeEfGfB6FEq0PeUQ" isUnique="false">
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_h_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_iPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_ifGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+      <ownedParameter xmi:id="_6gN_ivGeEfGfB6FEq0PeUQ" isUnique="false" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+        <upperValue xmi:type="uml:LiteralUnlimitedNatural" xmi:id="_6gN_i_GeEfGfB6FEq0PeUQ" value="1"/>
+        <lowerValue xmi:type="uml:LiteralInteger" xmi:id="_6gN_jPGeEfGfB6FEq0PeUQ" value="1"/>
+        <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_jfGeEfGfB6FEq0PeUQ" value=""/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_6gN_jvGeEfGfB6FEq0PeUQ" memberEnd="_6gN_dvGeEfGfB6FEq0PeUQ _6gN_j_GeEfGfB6FEq0PeUQ">
+    <ownedEnd xmi:id="_6gN_j_GeEfGfB6FEq0PeUQ" visibility="public" type="_6gN_dfGeEfGfB6FEq0PeUQ" isUnique="false" association="_6gN_jvGeEfGfB6FEq0PeUQ">
+      <eAnnotations xmi:id="_6gN_kPGeEfGfB6FEq0PeUQ" source="Objing">
+        <contents xmi:type="uml:Property" xmi:id="_6gN_kfGeEfGfB6FEq0PeUQ" name="MultiMin">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_kvGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_k_GeEfGfB6FEq0PeUQ" name="MultiMax">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_lPGeEfGfB6FEq0PeUQ" value="1"/>
+        </contents>
+        <contents xmi:type="uml:Property" xmi:id="_6gN_lfGeEfGfB6FEq0PeUQ" name="AccessMode">
+          <defaultValue xmi:type="uml:LiteralString" xmi:id="_6gN_lvGeEfGfB6FEq0PeUQ" value="no_access"/>
+        </contents>
+      </eAnnotations>
+    </ownedEnd>
+  </packagedElement>
+</uml:Model>

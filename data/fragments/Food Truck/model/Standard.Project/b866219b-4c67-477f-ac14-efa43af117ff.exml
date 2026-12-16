@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<!--GENERATED FILE, PLEASE DO NOT EDIT!!!--><EXT object="food truck" version="4">
+  <OBJECT>
+    <ID name="food truck" mc="Standard.Project" uid="b866219b-4c67-477f-ac14-efa43af117ff"/>
+    <ATTRIBUTES>
+      <ATT name="ProjectContext"></ATT>
+      <ATT name="ProjectDescr"></ATT>
+      <ATT name="Name"><![CDATA[food truck]]></ATT>
+      <ATT name="status">1970354901745664</ATT>
+    </ATTRIBUTES>
+    <DEPENDENCIES>
+      <COMP relation="Model">
+        <COMPID name="food truck" mc="Standard.Package" uid="5c94556e-e40e-496b-873f-70f316ccd5cf"/>
+      </COMP>
+      <COMP relation="DiagramRoot">
+        <COMPID name="food truck" mc="Infrastructure.DiagramSet" uid="ba6cca57-1b7c-435f-9aff-740a8cb17458"/>
+      </COMP>
+    </DEPENDENCIES>
+  </OBJECT>
+</EXT>
